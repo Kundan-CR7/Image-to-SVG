@@ -1,0 +1,37 @@
+# Ignore trained model files and common build/runtime artifacts
+
+# Model files and folders
+models/
+model/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.onnx
+*.sav
+*.joblib
+*.pkl
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.env
+.venv/
+
+# Node / tooling
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
