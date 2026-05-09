@@ -12,7 +12,9 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.2.4",
     "axios": "^1.16.0",
+    "imagetracerjs": "^1.2.6",
     "lucide-react": "^1.14.0",
+    "npyjs": "^1.1.0",
     "onnxruntime-web": "^1.25.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
